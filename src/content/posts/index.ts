@@ -79,6 +79,11 @@ export const posts: BlogPost[] = [...all]
   .map((p) => ({ ...p, coverImage: p.coverImage ?? covers[p.slug] }))
   .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
 
+// Articles that stay published (own URL, sitemap, search engines) but are kept
+// off the /blog listing and out of related reading on other articles.
+const UNLISTED = new Set(['farsi-speaking-physiotherapy-on-the-north-shore'])
+export const listedPosts: BlogPost[] = posts.filter((p) => !UNLISTED.has(p.slug))
+
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug)
 
 export const postsByCategory = () => {
@@ -94,8 +99,8 @@ export const postsByCategory = () => {
 // Up to `limit` other posts, preferring the same category, for "related reading".
 export function relatedPosts(slug: string, limit = 3): BlogPost[] {
   const current = postBySlug(slug)
-  if (!current) return posts.slice(0, limit)
-  const sameCat = posts.filter((p) => p.slug !== slug && p.category === current.category)
-  const rest = posts.filter((p) => p.slug !== slug && p.category !== current.category)
+  if (!current) return listedPosts.slice(0, limit)
+  const sameCat = listedPosts.filter((p) => p.slug !== slug && p.category === current.category)
+  const rest = listedPosts.filter((p) => p.slug !== slug && p.category !== current.category)
   return [...sameCat, ...rest].slice(0, limit)
 }

@@ -4,7 +4,7 @@ import Image from 'next/image'
 import PageHeader from '@/components/PageHeader'
 import BookCta from '@/components/BookCta'
 import RevealObserver from '@/components/RevealObserver'
-import { posts } from '@/content/posts'
+import { listedPosts as posts } from '@/content/posts'
 import { practitionerBySlug } from '@/lib/clinic'
 
 export const metadata: Metadata = {
