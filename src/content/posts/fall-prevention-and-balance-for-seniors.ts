@@ -99,7 +99,7 @@ const post: BlogPost = {
     { type: 'h2', text: 'How the Enhanced Care Program works' },
     {
       type: 'p',
-      text: 'Azalea runs an [Enhanced Care Program for seniors](/services/elderly-care) built specifically around balance, strength, and fall prevention. It begins with an individual assessment to find your risk factors, then sets a program at the right level for you, with the support and progression to keep it safe. Because the clinic is multidisciplinary under one roof, physiotherapy, kinesiology, and other care can work together on the same plan, and several practitioners provide care in Farsi as well as English.',
+      text: 'Azalea runs an [Enhanced Care Program for seniors](/services/elderly-care) built specifically around balance, strength, and fall prevention. It begins with an individual assessment to find your risk factors, then sets a program at the right level for you, with the support and progression to keep it safe. Because the clinic is multidisciplinary under one roof, physiotherapy, kinesiology, and other care can work together on the same plan.',
     },
     {
       type: 'p',
@@ -130,7 +130,7 @@ const post: BlogPost = {
     {
       category: 'general',
       q: 'What is the Enhanced Care Program at Azalea?',
-      a: 'It is a program for seniors focused on balance, strength, and fall prevention. It starts with an individual assessment, then a safely progressed exercise plan led by physiotherapy and kinesiology under one roof. Care is available in English and Farsi, and no referral is needed.',
+      a: 'It is a program for seniors focused on balance, strength, and fall prevention. It starts with an individual assessment, then a safely progressed exercise plan led by physiotherapy and kinesiology under one roof. No referral is needed.',
     },
   ],
   relatedServices: ['elderly-care', 'physiotherapy', 'kinesiology'],

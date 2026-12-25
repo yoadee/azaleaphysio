@@ -16,7 +16,7 @@ const values = [
   { h: 'Find the cause', body: 'Mary built the clinic around one principle: treat what is actually driving the problem, not just the sore spot. It is what patients come back for, and what they tell others about.' },
   { h: 'One team, one record', body: 'Your physiotherapist, kinesiologist, and acupuncturist share a hallway and a chart, not a fax machine. Care moves between them without a fresh referral.' },
   { h: 'Plain language', body: 'You leave the first visit knowing what is wrong, what the plan is, and roughly how long it will take. No jargon, no mystery.' },
-  { h: 'Care in your language', body: 'Several practitioners treat in Farsi as well as English, so a community well rooted on the North Shore can be understood, not just treated.' },
+  { h: 'Easy to start', body: 'No referral needed, most new patients are seen within the week, and we bill ICBC, WorkSafeBC, and most extended health plans directly.' },
 ]
 
 export default function AboutPage() {
@@ -35,7 +35,7 @@ export default function AboutPage() {
             Mary Ghoroghi opened Azalea on 16th Street in 2011 and still treats patients most days. Her reputation, the one that brings people across the North Shore, is for finding the cause of a problem when other clinics have only treated the symptom, then explaining it in language that makes sense. That is the standard the whole clinic is built to.
           </p>
           <p className="font-sans text-[18px] text-muted leading-[1.8]">
-            Fifteen years on, eight practitioners treat under one roof, and a second clinic on Marine Drive serves the west side of the district. That breadth is the point. A knee that needs physiotherapy, kinesiology, and the occasional acupuncture session is treated by people who share a hallway and a chart, not a fax machine, several of whom treat in Farsi as well as English.
+            Fifteen years on, eight practitioners treat under one roof, and a second clinic on Marine Drive serves the west side of the district. That breadth is the point. A knee that needs physiotherapy, kinesiology, and the occasional acupuncture session is treated by people who share a hallway and a chart, not a fax machine.
           </p>
           <p className="font-sans text-[18px] text-muted leading-[1.8]">
             We are not trying to be the biggest clinic on the North Shore. We are trying to be the one where your whole recovery happens in one place, handled by people who talk to each other about your case.

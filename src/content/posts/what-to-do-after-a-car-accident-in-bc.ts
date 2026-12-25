@@ -80,7 +80,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'ICBC pre-approves 25 physiotherapy visits in the first 12 weeks after a crash, with no referral and nothing upfront at a clinic that direct-bills. That 12-week window starts on the day of the accident, so booking early means more of your coverage goes toward recovery. You can [start ICBC physiotherapy](/icbc) with just your claim number, in English or Farsi, at either West Vancouver location.',
+      text: 'ICBC pre-approves 25 physiotherapy visits in the first 12 weeks after a crash, with no referral and nothing upfront at a clinic that direct-bills. That 12-week window starts on the day of the accident, so booking early means more of your coverage goes toward recovery. You can [start ICBC physiotherapy](/icbc) with just your claim number at either West Vancouver location.',
     },
     { type: 'h2', text: 'Keep records through your recovery' },
     {

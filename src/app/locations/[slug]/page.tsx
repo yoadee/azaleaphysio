@@ -125,10 +125,6 @@ export default async function LocationDetail({ params }: { params: Promise<{ slu
                 <dt className="text-[12px] uppercase tracking-[0.1em] text-muted">Direct billing</dt>
                 <dd className="text-text">ICBC, WorkSafeBC & most extended health</dd>
               </div>
-              <div className="flex flex-col gap-1 py-3" style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <dt className="text-[12px] uppercase tracking-[0.1em] text-muted">Languages</dt>
-                <dd className="text-text">English & Farsi</dd>
-              </div>
             </dl>
           </aside>
         </div>

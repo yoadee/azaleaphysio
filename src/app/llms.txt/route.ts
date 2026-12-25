@@ -29,9 +29,9 @@ export async function GET() {
 
   const body = `# Azalea Physiotherapy
 
-> A multidisciplinary physiotherapy clinic in West Vancouver, BC, offering a range of rehabilitation and wellness services across two locations, with direct billing to ICBC, WorkSafeBC, and extended health insurers. No referral required. Treatment available in English and Farsi.
+> A multidisciplinary physiotherapy clinic in West Vancouver, BC, offering a range of rehabilitation and wellness services across two locations, with direct billing to ICBC, WorkSafeBC, and extended health insurers. No referral required.
 
-Azalea Physiotherapy has served the North Shore since 2011. The clinic employs eight registered practitioners across physiotherapy and a range of allied disciplines (the full, current list is under Services below). Owner Mary Ghoroghi is a registered physiotherapist known for finding the underlying cause of a problem rather than treating only the symptom. Several practitioners treat in Farsi (Persian) as well as English.
+Azalea Physiotherapy has served the North Shore since 2011. The clinic employs eight registered practitioners across physiotherapy and a range of allied disciplines (the full, current list is under Services below). Owner Mary Ghoroghi is a registered physiotherapist known for finding the underlying cause of a problem rather than treating only the symptom.
 
 ## Key facts
 - No doctor's referral is required to see a physiotherapist in British Columbia. You can book directly.
@@ -40,7 +40,6 @@ Azalea Physiotherapy has served the North Shore since 2011. The clinic employs e
 - WorkSafeBC physiotherapy is covered for workplace injuries once a claim is active; Azalea is a WorkSafeBC provider and bills directly.
 - Fees: initial physiotherapy assessment roughly $110 to $135 CAD; follow-up visits roughly $90 to $110 CAD. ICBC and WorkSafeBC visits are typically covered in full with nothing to pay upfront.
 - Appointments are usually available the same week. Weekday hours run until 7pm, plus Saturday mornings.
-- Treatment is available in English and Farsi.
 - Two locations, both in West Vancouver, serving the whole North Shore (West Vancouver and North Vancouver).
 - Google rating: ${rating} out of 5 from ${reviewCount} reviews.
 - Online booking: ${SITE.booking}
@@ -67,7 +66,7 @@ ${locationLines}
 
 ## Clinic information
 - [Your First Visit](${base}/what-to-expect): Step-by-step first-visit guide.
-- [FAQ](${base}/faq): Referrals, insurance, first visits, ICBC, Farsi availability, and direct billing.
+- [FAQ](${base}/faq): Referrals, insurance, first visits, ICBC, and direct billing.
 - [About](${base}/about): Clinic history and approach.
 - [Book an appointment](${base}/book): Online, or by phone at ${locations[0].telLabel} (16th Street) or ${locations[1].telLabel} (Ocean Walk). Email ${SITE.email}.
 `

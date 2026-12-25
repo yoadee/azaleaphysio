@@ -73,7 +73,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'If you have a claim number and you are on the North Shore, you can [start your ICBC recovery at Azalea](/icbc) this week, in English or Farsi, at either West Vancouver location.',
+      text: 'If you have a claim number and you are on the North Shore, you can [start your ICBC recovery at Azalea](/icbc) this week at either West Vancouver location.',
     },
   ],
   faqs: [

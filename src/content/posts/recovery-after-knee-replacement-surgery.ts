@@ -108,7 +108,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'Guided physiotherapy through your knee replacement recovery is available in English or Farsi at either West Vancouver location, planned around the protocol your surgeon has set.',
+      text: 'Guided physiotherapy through your knee replacement recovery is available at either West Vancouver location, planned around the protocol your surgeon has set.',
     },
   ],
   faqs: [

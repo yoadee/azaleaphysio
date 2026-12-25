@@ -85,7 +85,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'If you are on the North Shore and something has been bothering you, you can [book directly](/book) at either of our West Vancouver locations, in English or Farsi, without waiting for a referral.',
+      text: 'If you are on the North Shore and something has been bothering you, you can [book directly](/book) at either of our West Vancouver locations without waiting for a referral.',
     },
   ],
   faqs: [
@@ -119,7 +119,7 @@ const post: BlogPost = {
   relatedConditions: ['car-accident-icbc', 'workplace-injuries'],
   cta: {
     heading: 'No referral needed. Book when you are ready.',
-    body: 'Direct access means you can start physiotherapy this week at either West Vancouver location, in English or Farsi. Bring a claim number if it is an ICBC or WorkSafeBC injury.',
+    body: 'Direct access means you can start physiotherapy this week at either West Vancouver location. Bring a claim number if it is an ICBC or WorkSafeBC injury.',
   },
 }
 

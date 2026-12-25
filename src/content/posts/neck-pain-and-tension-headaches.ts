@@ -83,7 +83,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'If your headaches are linked to a tight, sore neck and a desk-bound day, an assessment can tell you how much of the problem is coming from the neck and what will settle it. You can book at either West Vancouver location, in English or Farsi, without a referral. For headaches that involve the jaw as well, see how we treat [headaches and jaw pain](/conditions/headaches-jaw-pain).',
+      text: 'If your headaches are linked to a tight, sore neck and a desk-bound day, an assessment can tell you how much of the problem is coming from the neck and what will settle it. You can book at either West Vancouver location without a referral. For headaches that involve the jaw as well, see how we treat [headaches and jaw pain](/conditions/headaches-jaw-pain).',
     },
   ],
   faqs: [

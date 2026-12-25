@@ -87,7 +87,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'When you are ready, you can [book](/book) a first [physiotherapy](/services/physiotherapy) assessment at either West Vancouver location, in English or Farsi, usually within the same week.',
+      text: 'When you are ready, you can [book](/book) a first [physiotherapy](/services/physiotherapy) assessment at either West Vancouver location, usually within the same week.',
     },
   ],
   faqs: [
@@ -121,7 +121,7 @@ const post: BlogPost = {
   relatedConditions: ['back-neck-pain', 'sports-injuries'],
   cta: {
     heading: 'Know what is wrong, and what to do about it.',
-    body: 'A first assessment gives you a clear diagnosis, a plain-language explanation, and a plan. Book at either West Vancouver location, in English or Farsi, usually within the week.',
+    body: 'A first assessment gives you a clear diagnosis, a plain-language explanation, and a plan. Book at either West Vancouver location, usually within the week.',
   },
 }
 

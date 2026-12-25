@@ -94,7 +94,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'Whatever the injury, the approach is the same: find and treat the cause, rebuild the capacity your job needs, and return you to work safely. If you have had a workplace injury on the North Shore, you can begin treatment with us, in English or Farsi, at either West Vancouver location.',
+      text: 'Whatever the injury, the approach is the same: find and treat the cause, rebuild the capacity your job needs, and return you to work safely. If you have had a workplace injury on the North Shore, you can begin treatment with us at either West Vancouver location.',
     },
   ],
   faqs: [

@@ -121,7 +121,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'If your back pain is not settling, keeps returning, or is limiting your work and daily life, it is worth getting assessed so the plan targets your specific cause. You can book at either West Vancouver location, in English or Farsi, without a referral.',
+      text: 'If your back pain is not settling, keeps returning, or is limiting your work and daily life, it is worth getting assessed so the plan targets your specific cause. You can book at either West Vancouver location without a referral.',
     },
   ],
   faqs: [

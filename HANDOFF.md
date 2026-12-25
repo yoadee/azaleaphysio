@@ -1,6 +1,16 @@
 # Azalea Physiotherapy — Handoff
 
-_Last updated: 2026-07-20 — imagery overhaul + logo rebuild sit UNCOMMITTED in the working tree awaiting Abtin's review (see block below). NOTHING is ever pushed without Abtin's explicit approval. Site remains live at https://azaleaphysio.com._
+_Last updated: 2026-12-25. NOTHING is ever pushed without Abtin's explicit approval. Site is live at https://azaleaphysio.com._
+
+---
+
+## ▶ STATE 2026-12-25
+
+- **Image/logo refresh is LIVE.** Commit e11ba0a was fast-forwarded onto mvp-rebuild and deployed with Abtin's approval. The block below is history; nothing in it is pending any more.
+- **Uncommitted, awaiting review (DO NOT PUSH):** Farsi mentions removed from all English pages (home, about, team, careers, refer, location pages, FAQ, llms.txt, 16 blog posts) and from two bios. Left in place on purpose, pending Abtin's call: the /fa pages, the hreflang links to them, the English blog post farsi-speaking-physiotherapy-on-the-north-shore, and the Persian values in JSON-LD (layout.tsx, schema.ts). Build + tsc clean.
+- **Round 3 images, uncommitted, awaiting review (DO NOT PUSH):** sports-medicine direction after Mary said the site looks like a spa. All 19 abstract blog covers replaced with rehab/assessment/sport photos (old files deleted, map in src/content/posts/index.ts); new service images for physiotherapy (coached step-down), osteopathy, yoga-therapy; home about image is now a busy rehab gym. Processing in scripts/integrate-images-r3.mjs (same light warm grade as round 2); sources and prompts in gitignored scripts/gen/r3/ (run.mjs, qc.mjs). Every image passed a zoomed face/hand check; two were re-rolled (Apple logo on a tablet, stairs going downhill). tsc + build clean.
+- **Image generation path:** Higgsfield CLI (`higgsfield`, model nano_banana_3, 16:9, 2k, max 2 jobs at once). The claude.ai Higgsfield connector is signed into a different, empty account; do not use it.
+- **Still open:** the featured post on /blog is the Farsi-speaking article (decision pending along with /fa pages and Persian JSON-LD). Competitors checked (Allan McGavin, Myodetox, Lynn Valley, Treloar) all use navy/blue on white; if Mary still reads spa after these images, the warm stone palette is the next suspect.
 
 ---
 

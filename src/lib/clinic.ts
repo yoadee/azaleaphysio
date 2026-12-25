@@ -945,7 +945,7 @@ export const team: Practitioner[] = [
     img: '/images/existing/team-Noushin.jpg',
     languages: ['English', 'Farsi'],
     focus: ['Orthopaedic rehab', 'Neck and back pain', 'ICBC recovery'],
-    bio: 'Noushin Nouri is a Registered Physiotherapist with over 11 years of experience helping patients recover from injuries, improve mobility, and return to the activities they enjoy. She began her physiotherapy career in Iran after graduating in 2011 and continued practicing in orthopedic and rehabilitation settings before relocating to Canada and becoming fully licensed as a physiotherapist.\n\nHer clinical focus includes musculoskeletal conditions, sports injuries, post-operative rehabilitation, and chronic pain management. Noushin believes in creating individualized treatment plans based on each patient’s specific needs and goals. Her approach combines manual therapy, active rehabilitation, and evidence-informed techniques to support long-term recovery and functional improvement.\n\nShe values building strong connections with her patients and empowering them through education and movement-based therapy. Noushin is committed to providing a supportive and positive environment where patients feel confident throughout their rehabilitation journey.\n\nOutside the clinic, she enjoys travelling, camping, spending time outdoors, and exploring nature with family and friends. She provides care in both English and Farsi.',
+    bio: 'Noushin Nouri is a Registered Physiotherapist with over 11 years of experience helping patients recover from injuries, improve mobility, and return to the activities they enjoy. She began her physiotherapy career in Iran after graduating in 2011 and continued practicing in orthopedic and rehabilitation settings before relocating to Canada and becoming fully licensed as a physiotherapist.\n\nHer clinical focus includes musculoskeletal conditions, sports injuries, post-operative rehabilitation, and chronic pain management. Noushin believes in creating individualized treatment plans based on each patient’s specific needs and goals. Her approach combines manual therapy, active rehabilitation, and evidence-informed techniques to support long-term recovery and functional improvement.\n\nShe values building strong connections with her patients and empowering them through education and movement-based therapy. Noushin is committed to providing a supportive and positive environment where patients feel confident throughout their rehabilitation journey.\n\nOutside the clinic, she enjoys travelling, camping, spending time outdoors, and exploring nature with family and friends.',
     registration: 'Registered with the College of Physical Therapists of British Columbia',
   },
   {
@@ -966,7 +966,7 @@ export const team: Practitioner[] = [
     img: '/images/existing/team-Faranak-Shekoohi.jpg',
     languages: ['English', 'Farsi'],
     focus: ['Kinesiology and active rehab', 'ICBC programs', 'Strength rebuilding'],
-    bio: 'Faranak Shekoohi has 10 years of Iranian clinical and hospital experience in the field of Physiotherapy and more than 5 years of Canadian experience as a Physio-Assistant and as a Practicing Kinesiologist. She earned a Bachelor of Physiotherapy from Shiraz University of Medical Sciences, Iran, in 2000. She mainly worked with orthopedic, rheumatoid and musculoskeletal disorders and sport-injury patients in private clinics, general hospitals and home care centres. Besides, Faranak has been an active member of the Iranian Physiotherapy Association and a member of the BC Association of Kinesiology as well.\n\nHaving lots of experience working with different patients makes her confident enough to implement therapeutic exercise to help people who suffer from poor posture, poor condition and osteoporosis, etc., and also people who are candidates for the Active Rehab Program, ICBC clients. She speaks English and Farsi fluently.',
+    bio: 'Faranak Shekoohi has 10 years of Iranian clinical and hospital experience in the field of Physiotherapy and more than 5 years of Canadian experience as a Physio-Assistant and as a Practicing Kinesiologist. She earned a Bachelor of Physiotherapy from Shiraz University of Medical Sciences, Iran, in 2000. She mainly worked with orthopedic, rheumatoid and musculoskeletal disorders and sport-injury patients in private clinics, general hospitals and home care centres. Besides, Faranak has been an active member of the Iranian Physiotherapy Association and a member of the BC Association of Kinesiology as well.\n\nHaving lots of experience working with different patients makes her confident enough to implement therapeutic exercise to help people who suffer from poor posture, poor condition and osteoporosis, etc., and also people who are candidates for the Active Rehab Program, ICBC clients.',
   },
   {
     slug: 'kambiz-navirian',
@@ -1050,11 +1050,6 @@ export const faqs: Faq[] = [
     category: 'insurance',
     q: 'How much does physiotherapy cost?',
     a: 'An initial assessment runs roughly $110 to $135 and follow-ups roughly $90 to $110, depending on length and practitioner. Most extended health plans reimburse a significant share, and ICBC and WorkSafeBC visits are typically covered in full with nothing to pay upfront.',
-  },
-  {
-    category: 'general',
-    q: 'Can I be treated in Farsi?',
-    a: 'Yes. Several of our practitioners, across physiotherapy, kinesiology, acupuncture, and counselling, treat in Farsi as well as English. If you would prefer your appointment in Farsi, tell us when you book and we will match you with the right practitioner.',
   },
   {
     category: 'booking',

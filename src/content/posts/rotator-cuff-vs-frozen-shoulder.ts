@@ -106,7 +106,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'An early assessment is worth it precisely because the two conditions look alike but need opposite handling at certain stages. A clear diagnosis means the right treatment from the start, in English or Farsi, at either West Vancouver location.',
+      text: 'An early assessment is worth it precisely because the two conditions look alike but need opposite handling at certain stages. A clear diagnosis means the right treatment from the start at either West Vancouver location.',
     },
   ],
   faqs: [

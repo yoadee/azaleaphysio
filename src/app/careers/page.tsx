@@ -25,7 +25,7 @@ export default function CareersPage() {
             Azalea brings physiotherapy, kinesiology, osteopathy, acupuncture, and more under one roof across two West Vancouver locations. Practitioners here share notes and patients, so your work fits into a fuller plan rather than standing alone.
           </p>
           <p className="font-sans text-[16px] text-muted leading-[1.8]">
-            We hire for clinical depth and for the willingness to talk to colleagues about a shared case. Roles open across disciplines, and we particularly value practitioners who treat in Farsi as well as English.
+            We hire for clinical depth and for the willingness to talk to colleagues about a shared case. Roles open across disciplines.
           </p>
           <div className="mt-6 p-8 bg-stone reveal">
             <p className="font-display italic text-[20px] font-light text-text mb-3">Interested?</p>

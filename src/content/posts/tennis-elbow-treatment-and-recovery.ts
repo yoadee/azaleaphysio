@@ -93,7 +93,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'An assessment confirms it is tennis elbow rather than something else, and sets you up with a loading plan pitched at the right level. That is available in English or Farsi at either West Vancouver location.',
+      text: 'An assessment confirms it is tennis elbow rather than something else, and sets you up with a loading plan pitched at the right level. That is available at either West Vancouver location.',
     },
   ],
   faqs: [

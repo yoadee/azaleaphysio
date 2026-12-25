@@ -93,7 +93,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'Not sure where to start? A first [physiotherapy](/services/physiotherapy) assessment will diagnose the problem and, if a different approach suits you better, point you to it. Either West Vancouver location can see you in English or Farsi.',
+      text: 'Not sure where to start? A first [physiotherapy](/services/physiotherapy) assessment will diagnose the problem and, if a different approach suits you better, point you to it. You can book at either West Vancouver location.',
     },
   ],
   faqs: [

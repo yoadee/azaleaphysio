@@ -147,7 +147,7 @@ const post: BlogPost = {
   relatedConditions: ['whiplash', 'car-accident-icbc'],
   cta: {
     heading: 'Treat whiplash early, recover faster.',
-    body: 'Start guided whiplash physiotherapy this week, in English or Farsi. If your injury came from a crash, bring your ICBC claim number and we handle the billing.',
+    body: 'Start guided whiplash physiotherapy this week. If your injury came from a crash, bring your ICBC claim number and we handle the billing.',
   },
 }
 

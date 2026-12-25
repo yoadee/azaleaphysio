@@ -36,10 +36,6 @@ const reasons = [
     title: 'Registered, accountable clinicians',
     body: 'Our physiotherapists are registered with the College of Physical Therapists of BC. Care is evidence-based and documented.',
   },
-  {
-    title: 'English and Farsi',
-    body: 'A largely Farsi-speaking team, so Persian-speaking patients are assessed and guided in their own language. A genuine difference for the North Shore community.',
-  },
 ]
 
 const afterSteps = [

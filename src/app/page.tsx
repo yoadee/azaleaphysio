@@ -121,7 +121,7 @@ export default function Home() {
             The cause, not just the symptom.
           </h1>
           <p className="font-sans text-[17px] text-muted leading-[1.65] mb-10 max-w-[480px]">
-            West Vancouver comes to Azalea to find what is actually driving the pain, not just to quiet it. Eight practitioners and eleven disciplines under one roof, in English or Farsi.
+            West Vancouver comes to Azalea to find what is actually driving the pain, not just to quiet it. Eight practitioners and eleven disciplines under one roof.
           </p>
           <div className="flex flex-col gap-5 mb-10">
             <div className="flex flex-wrap items-center gap-4">
@@ -190,7 +190,7 @@ export default function Home() {
             { value: 'Direct billing', desc: 'We bill your insurer directly, so there is nothing to pay upfront for the covered portion.' },
             { value: 'No referral', desc: 'Physiotherapy in BC does not need a doctor’s note. Book with us directly.' },
             { value: 'Same-week visits', desc: 'Most new patients are seen within the same week they call.' },
-            { value: 'Farsi spoken', desc: 'Several of our practitioners treat in Persian as well as English.' },
+            { value: 'Two locations', desc: 'Clinics on 16th Street and Marine Drive, open weekdays to 7pm and on Saturdays.' },
           ].map(({ value, desc }) => (
             <div key={value} className="reveal">
               <p className="font-display italic text-[23px] text-dark-text mb-3">{value}</p>
@@ -301,7 +301,7 @@ export default function Home() {
           <div className="relative min-h-[360px] md:min-h-0 overflow-hidden">
             <Image
               src="/images/generated/clinic-about.jpg"
-              alt="The daylit rehab gym at Azalea Physiotherapy, with treatment tables, weights and mirrors"
+              alt="A physiotherapist coaching a patient through a kettlebell lift in a busy rehab gym"
               fill
               className="object-cover object-center"
               sizes="(max-width: 768px) 100vw, 42vw"
@@ -315,7 +315,7 @@ export default function Home() {
               Azalea opened on 16th Street in 2011 with a simple idea: a patient should not have to drive across the Lower Mainland to assemble their own care. Fifteen years on, eight practitioners treat under one roof, and a second clinic on Marine Drive serves the west side of the district.
             </p>
             <p className="font-sans text-[15px] text-dark-text/80 leading-[1.8] mb-14 reveal">
-              That breadth is the point. A knee that needs physiotherapy, kinesiology, and the occasional acupuncture session is treated by people who share a hallway, not a fax machine. Several of our practitioners also treat in Farsi, which matters to a community well rooted on the North Shore.
+              That breadth is the point. A knee that needs physiotherapy, kinesiology, and the occasional acupuncture session is treated by people who share a hallway, not a fax machine.
             </p>
             <div
               className="grid grid-cols-3 gap-8 pt-10"
@@ -345,7 +345,7 @@ export default function Home() {
                 The people behind your recovery.
               </h2>
               <p className="font-sans text-[16px] text-muted">
-                Eight practitioners, each with a specific focus, and several who treat in Farsi as well as English. This is who you will actually see.
+                Eight practitioners, each with a specific focus. This is who you will actually see.
               </p>
             </div>
             <Link

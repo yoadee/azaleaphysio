@@ -103,7 +103,7 @@ const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'Recovery is not always a straight line. Good days and flare days are normal early on, and the trend over weeks matters more than any single day. Your physiotherapist will give you a realistic timeline after the first assessment and adjust it as you progress. If your sciatica is not settling, is getting worse, or is limiting your daily life, it is worth getting assessed. You can book at either West Vancouver location, in English or Farsi, without a referral.',
+      text: 'Recovery is not always a straight line. Good days and flare days are normal early on, and the trend over weeks matters more than any single day. Your physiotherapist will give you a realistic timeline after the first assessment and adjust it as you progress. If your sciatica is not settling, is getting worse, or is limiting your daily life, it is worth getting assessed. You can book at either West Vancouver location without a referral.',
     },
   ],
   faqs: [

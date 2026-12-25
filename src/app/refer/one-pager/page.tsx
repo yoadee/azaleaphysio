@@ -18,7 +18,6 @@ const whyRefer = [
   'Direct billing to ICBC, WorkSafeBC and most extended health plans',
   'Multidisciplinary team under one roof, one coordinated plan',
   'Physiotherapists registered with the College of Physical Therapists of BC',
-  'Care in English and Farsi',
 ]
 
 const treats = [
@@ -173,7 +172,7 @@ export default async function ReferOnePager() {
               Scan to open our referral page, or visit azaleaphysio.com/refer
             </p>
             <p className="font-sans text-[11px] text-muted leading-[1.7] mt-2">
-              CPTBC-registered physiotherapists · Direct billing ICBC, WorkSafeBC &amp; extended health · English &amp; Farsi
+              CPTBC-registered physiotherapists · Direct billing ICBC, WorkSafeBC &amp; extended health
             </p>
             <p className="font-sans text-[11px] text-muted mt-1">{SITE.email}</p>
           </div>
