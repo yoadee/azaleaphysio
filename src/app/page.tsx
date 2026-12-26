@@ -168,8 +168,8 @@ export default function Home() {
 
         <div className="relative hidden md:block min-h-[520px]">
           <Image
-            src="/images/generated/hero-option-1.jpg"
-            alt="A physiotherapist guiding a patient through a resistance-band exercise at Azalea Physiotherapy"
+            src="/images/generated/home-hero.jpg"
+            alt="A physiotherapist checking an athlete's knee alignment during a single-leg squat"
             fill
             className="object-cover object-center"
             priority
@@ -300,7 +300,7 @@ export default function Home() {
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-[42fr_58fr]">
           <div className="relative min-h-[360px] md:min-h-0 overflow-hidden">
             <Image
-              src="/images/generated/clinic-about.jpg"
+              src="/images/generated/home-about.jpg"
               alt="A physiotherapist coaching a patient through a kettlebell lift in a busy rehab gym"
               fill
               className="object-cover object-center"

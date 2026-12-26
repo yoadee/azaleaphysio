@@ -24,7 +24,7 @@ async function cover(n, name) {
 await service('1-squat', 'public/images/generated/services/physiotherapy.jpg') // coached step-down
 await service('3-osteo', 'public/images/generated/services/osteopathy.jpg') // seated spine assessment
 await service('mobility', 'public/images/generated/services/yoga-therapy.jpg') // coached mobility lunge
-await service('gym-wide', 'public/images/generated/clinic-about.jpg') // busy rehab gym
+// (home about is now the portrait render written in round 4 below)
 
 // Blog covers
 const covers = {
@@ -37,3 +37,22 @@ const covers = {
 }
 for (const [n, name] of Object.entries(covers)) await cover(n, name)
 console.log('done')
+
+// Round 4: portrait home hero + about, and one header image per condition page.
+import { mkdirSync } from 'node:fs'
+async function portrait(n, out, w, h) {
+  const i = await warm(sharp(src(n)).resize(w, h, { fit: 'cover' }))
+    .jpeg({ quality: 82, progressive: true, mozjpeg: true })
+    .toFile(out)
+  console.log(`${out}  ${(i.size / 1024).toFixed(0)}KB`)
+}
+await portrait('home-hero', 'public/images/generated/home-hero.jpg', 1400, 2100)
+await portrait('home-about', 'public/images/generated/home-about.jpg', 1400, 1867)
+mkdirSync('public/images/generated/conditions', { recursive: true })
+for (const slug of [
+  'back-neck-pain', 'knee-pain', 'shoulder-injuries', 'car-accident-icbc', 'whiplash', 'sports-injuries',
+  'post-surgical-rehab', 'workplace-injuries', 'arthritis-joint-pain', 'headaches-jaw-pain', 'balance-mobility',
+  'sciatica', 'tennis-elbow', 'plantar-fasciitis', 'golf-injury', 'ski-snowboard-injury',
+]) await service(`c-${slug}`, `public/images/generated/conditions/${slug}.jpg`)
+await service('gait', 'public/images/generated/conditions/index.jpg')
+console.log('round 4 done')

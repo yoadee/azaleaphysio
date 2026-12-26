@@ -8,6 +8,25 @@ import JsonLd from '@/components/JsonLd'
 import { conditions, conditionBySlug, serviceBySlug } from '@/lib/clinic'
 import { faqPageSchema } from '@/lib/schema'
 
+const CONDITION_IMAGE_ALT: Record<string, string> = {
+  'back-neck-pain': 'A physiotherapist checking a patient\'s lower back as he bends forward',
+  'knee-pain': 'A physiotherapist examining a runner\'s knee on a treatment table',
+  'shoulder-injuries': 'A physiotherapist guiding a patient\'s arm to assess shoulder movement',
+  'car-accident-icbc': 'A physiotherapist assessing a patient\'s shoulders and upper back',
+  whiplash: 'A physiotherapist supporting a patient\'s head during a gentle neck treatment',
+  'sports-injuries': 'A physiotherapist taping a young soccer player\'s ankle',
+  'post-surgical-rehab': 'A patient in a knee brace walking between parallel bars with a physiotherapist',
+  'workplace-injuries': 'A physiotherapist measuring a patient\'s grip strength',
+  'arthritis-joint-pain': 'A physiotherapist gently moving an older patient\'s fingers',
+  'headaches-jaw-pain': 'A physiotherapist assessing a patient\'s jaw on a treatment table',
+  'balance-mobility': 'An older man stepping over low hurdles with a physiotherapist beside him',
+  sciatica: 'A physiotherapist treating a patient\'s lower back on a treatment table',
+  'tennis-elbow': 'A physiotherapist coaching a wrist-strengthening exercise with a light dumbbell',
+  'plantar-fasciitis': 'A physiotherapist pressing into the arch of a runner\'s foot',
+  'golf-injury': 'A physiotherapist assessing a golfer\'s trunk rotation with a club across his shoulders',
+  'ski-snowboard-injury': 'A skier practising a single-leg landing on a balance dome with a physiotherapist watching',
+}
+
 export function generateStaticParams() {
   return conditions.map((c) => ({ slug: c.slug }))
 }
@@ -60,6 +79,7 @@ export default async function ConditionDetail({ params }: { params: Promise<{ sl
         title={`${c.name} in West Vancouver`}
         lead={c.intro}
         cta
+        image={{ src: `/images/generated/conditions/${c.slug}.jpg`, alt: CONDITION_IMAGE_ALT[c.slug] ?? `Physiotherapy for ${c.name.toLowerCase()} at Azalea` }}
       />
 
       {/* How we treat it — answer-first approach + recovery */}

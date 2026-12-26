@@ -20,6 +20,7 @@ export default function ConditionsPage() {
         trail={[{ label: 'Conditions' }]}
         title="Start with the pain, not the paperwork."
         lead="Tell us where it hurts. These are the problems we treat most, each handled by the right discipline under one roof."
+        image={{ src: '/images/generated/conditions/index.jpg', alt: 'A physiotherapist watching a runner on a treadmill during a gait assessment' }}
       />
 
       <section className="bg-bg px-6 sm:px-10 md:px-14 py-16 md:py-20">
